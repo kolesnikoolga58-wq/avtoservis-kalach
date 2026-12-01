@@ -1,0 +1,49 @@
+/* Visual variation of VS-03. Colours and font families are in styles.json. */
+:root{--r:10px;--wrap:1240px}
+body{font-size:17px}
+.s-bar{border-bottom:1px solid var(--hair)}
+.s-bar__brand i{border-radius:2px;transform:rotate(-12deg)}
+.s-hero h1{font-size:clamp(2.4rem,4.4vw,4.15rem);line-height:1.04;letter-spacing:-.045em}
+.s-eyebrow{font-size:.875rem;letter-spacing:.08em}
+.s-hero__bg img{opacity:.18}
+.s-hero__photo img{aspect-ratio:16/9;object-position:50% 62%}
+.s-btn{border-radius:7px}
+.s-widget{gap:15px;border-top:3px solid var(--c-accent);padding:24px}
+.s-widget__title{font-size:1.6rem;letter-spacing:-.03em}
+.booking-note{font-size:.9rem;color:var(--c-ink-soft);line-height:1.5;margin-top:-5px}
+.s-widget legend{font-size:.875rem;letter-spacing:.045em}
+.s-chip{border-radius:6px;min-height:42px}
+.s-chips--col{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.s-chip--row{font-size:.9rem;justify-content:flex-start;padding:11px 12px}
+.s-chip--row b:empty{display:none}
+.s-bubble{margin-left:0;border-radius:8px;font-size:.9rem;line-height:1.45}
+.s-bubble__label,.s-hero__photo figcaption,.s-photos figcaption{font-size:.875rem}
+.s-send__note,.s-note{font-size:.9rem}
+.s-section__head h2{letter-spacing:-.035em}
+.s-steps__item{background:transparent;border:0;border-top:1px solid var(--hair);border-radius:0;padding:24px 12px 0 0}
+.s-steps__n{border-radius:4px}
+.s-promises{display:block}
+.s-promises li{padding:24px 0;border:0;border-bottom:1px solid var(--hair);border-radius:0;background:transparent;grid-template-columns:1fr 1.5fr;gap:32px}
+.s-board__row{gap:12px;align-items:flex-start}
+.s-board__name{min-width:0}
+.s-board__name em{font-size:.875rem}
+.s-board__price{line-height:1.4;font-family:var(--f-text);font-size:1.05rem;color:var(--c-accent)}
+.s-contacts__actions{flex-wrap:wrap}
+#widget,#prices,#contacts{scroll-margin-top:84px}
+.s-photos img{aspect-ratio:4/3}
+.s-photos img[src$="entrance.webp"]{object-fit:contain;background:var(--c-surface)}
+.s-foot{font-size:.875rem}
+@media(max-width:700px){
+ .s-hero h1{font-size:2.55rem;max-width:13ch;line-height:1.05}
+ .s-hero{gap:28px;padding-top:28px}
+ .s-bar__brand{font-size:.875rem}
+ .s-bar__right .s-btn{font-size:.8rem;padding:0 12px}
+ .s-widget{padding:20px;gap:16px}
+ .s-promises li{grid-template-columns:1fr;gap:10px}
+ .s-board__price{font-size:1rem}
+ .s-board__dots{min-width:0}
+ .s-photos img{aspect-ratio:4/3}
+ .s-hero__photo{margin-top:24px}
+ .s-dock .s-btn{min-height:46px;font-size:.875rem}
+}
+@media(max-width:360px){.s-bar__brand{font-size:.8rem}.s-bar{gap:6px}.s-chips--col{grid-template-columns:1fr}.s-hero h1{font-size:2.2rem}}
